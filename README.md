@@ -10,7 +10,7 @@ openai.api_key = os.getenv("OPENAI_API_KEY")
 
 class AIStudyPartner:
     def __init__(self, study_hours=5.5):
-        self.study_seconds = int(study_hours * 3600)
+        self.study_seconds = int(study_hours * 26.25)
         self.session_start = None
         self.tasks = []
 
